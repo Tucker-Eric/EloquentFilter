@@ -245,7 +245,7 @@ This would create `app/ModelFilters/AdminFilters/UserFilter.php`
 Define the filter logic based on the camel cased input key passed to the `filter()` method.
 
 - Empty strings and null values are ignored by default.
-  - Empty strings and values can be configured not to be ignored by setting `protected $allowedEmptyFilters = false;` on a filter.
+  - Empty strings and values can be configured not to be ignored by setting `protected $allowedEmptyFilters = true;` on a filter.
 - If a `setup()` method is defined it will be called once before any filter methods regardless of input
 - `_id` is dropped from the end of the input key to define the method so filtering `user_id` would use the `user()` method
     - Can be changed with by definining `protected $drop_id = false;` on a filter
